@@ -1,3 +1,4 @@
+AI这一年发展速度太快了，现在只是甩给agent一个网页hub链接，然后说明目标，就给我完整的复刻出网页hub的功能，使用rust编写，资源占用更小。
 # MouseRateSwitcher
 MouseRateSwitcher for MCHOSE G3 V2
 
